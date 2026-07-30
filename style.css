@@ -1,0 +1,181 @@
+/* Styling Global */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: linear-gradient(135deg, #ffebee 0%, #fce4ec 100%);
+    font-family: 'Poppins', sans-serif;
+    color: #333;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* Container Utama */
+.main-container {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Header/Judul */
+.header {
+    text-align: center;
+    margin-bottom: 40px;
+    margin-top: 20px;
+}
+
+.main-title {
+    font-family: 'Dancing Script', cursive;
+    color: #d81b60;
+    font-size: 3rem;
+    margin-bottom: 5px;
+    animation: pulse 1.5s infinite;
+}
+
+.anniv-date {
+    color: #ad1457;
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #6c757d;
+    font-size: 1rem;
+}
+
+/* Animasi Judul */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+    100% { transform: scale(1); }
+}
+
+/* Container Galeri Foto */
+.gallery-container {
+    display: flex;
+    flex-direction: column;
+    gap: 25px; /* Jarak antar foto */
+}
+
+/* Item Foto (Gaya Polaroid/Card) */
+.photo-item {
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    overflow: hidden;
+    transition: transform 0.3s ease;
+    opacity: 0;
+    animation: fadeInUp 0.8s ease forwards;
+}
+
+/* Efek Hover di Komputer */
+@media (min-width: 768px) {
+    .photo-item:hover {
+        transform: scale(1.03) translateY(-5px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    }
+}
+
+/* Styling Gambar */
+.photo-item img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-bottom: 2px solid #f8bbd0;
+}
+
+/* Styling Teks di Bawah Foto */
+.photo-text {
+    padding: 15px;
+    text-align: center;
+}
+
+.photo-text h3 {
+    color: #d81b60;
+    margin-bottom: 8px;
+    font-size: 1.2rem;
+}
+
+.photo-text p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #444;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    color: #ad1457;
+    font-size: 0.9rem;
+}
+
+/* Animasi Muncul dari Bawah */
+@keyframes fadeInUp {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Delay Animasi tiap Foto */
+.photo-item:nth-child(1) { animation-delay: 0.2s; }
+.photo-item:nth-child(2) { animation-delay: 0.4s; }
+.photo-item:nth-child(3) { animation-delay: 0.6s; }
+.photo-item:nth-child(4) { animation-delay: 0.8s; }
+.photo-item:nth-child(5) { animation-delay: 1.0s; }
+.photo-item:nth-child(6) { animation-delay: 1.2s; }
+.photo-item:nth-child(7) { animation-delay: 1.4s; }
+.photo-item:nth-child(8) { animation-delay: 1.6s; }
+.photo-item:nth-child(9) { animation-delay: 1.8s; }
+.photo-item:nth-child(10) { animation-delay: 2.0s; }
+
+/* Styling Tombol Floating Musik */
+.music-btn {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background-color: #d81b60;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 30px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    box-shadow: 0 4px 15px rgba(216, 27, 96, 0.4);
+    cursor: pointer;
+    z-index: 1000;
+    transition: all 0.3s ease;
+}
+
+.music-btn:hover {
+    transform: scale(1.08);
+    background-color: #ad1457;
+}
+
+/* Styling Tombol Love Tambahan */
+.love-section {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.love-btn {
+    background: linear-gradient(45deg, #ff416c, #ff4b2b);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.1rem;
+    font-weight: bold;
+    border-radius: 30px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(255, 65, 108, 0.4);
+    transition: transform 0.2s;
+}
+
+.love-btn:hover {
+    transform: scale(1.05);
+}
